@@ -11,8 +11,9 @@ Explore snowy rooftops, cobbled streets and decorated Christmas trees. Every ten
 
 The whole game is free and works offline. No purchases, no account, no tracking and no third-party adverts. Includes links to our other games.
 
-**Free on Google Play.**
+**Free on the App Store and Google Play.**
 
+<a href="https://apps.apple.com/gb/app/chimney-chase/id6838915939"><img src="/static/images/apps/app-store-badge.svg" alt="Download Chimney Chase on the App Store" height="40" style="vertical-align: middle;"></a>
 <a href="https://play.google.com/store/apps/details?id=uk.co.westsmith.chimneychase"><img src="/static/images/apps/google-play-badge.png" alt="Get Chimney Chase on Google Play" height="59" style="height: 59px; width: auto; vertical-align: middle; margin: -10px -9px;"></a>
 
 [Support](/apps/chimney-chase/support) · [Privacy policy](/apps/chimney-chase/privacy-policy)
