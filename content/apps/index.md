@@ -22,7 +22,7 @@ Explore the apps below, or [talk to us about developing a mobile app for your bu
   Mahjong solitaire with clearable deals, six tile designs and five musical tables. Free on the App Store and Google Play.
 
 - [**Chimney Chase**](./chimney-chase)
-  Guide Santa between snowy rooftops, deliver presents and light up the village. A free Christmas arcade game. Coming soon for iPhone and iPad.
+  Guide Santa between snowy rooftops, deliver presents and light up the village. A free Christmas arcade game. [Free on Google Play](https://play.google.com/store/apps/details?id=uk.co.westsmith.chimneychase). Coming soon for iPhone and iPad.
 
 - [**Chimney Teeter**](./chimney-teeter)
   Tilt snowy roofs and guide presents into clear chimneys. A free Christmas arcade game with no purchases or third-party adverts. Free on the App Store and Google Play.
